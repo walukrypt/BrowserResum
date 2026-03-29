@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "BrowserResume",
+  "version": "1.0",
+  "description": "AI-powered browser history manager with Notion MCP",
+  "permissions": ["history", "tabs", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
